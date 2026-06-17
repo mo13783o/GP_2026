@@ -1,0 +1,39 @@
+1) شغل الروبوت بالطريقة الحالية
+Terminal 1
+cd ~/GP_2026
+source install/setup.bash
+
+ros2 launch my_robot_description view_robot.launch.py
+
+
+Terminal 2
+cd ~/GP_2026
+source install/setup.bash
+
+ros2 launch robot_bringup slam.launch.py
+
+
+
+2) تأكد من الـ nodes
+
+في Terminal جديد:
+
+ros2 node list
+
+
+
+3) اختبر الحركة
+
+في Terminal جديد:
+
+ros2 run cmd_vel_bridge bridge
+
+
+
+وفي Terminal جديد:
+
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
+note:
+check com in (cpp_node - full_sys_launch - cmd_vel_node) & (lidar launch)
+check path for slam parameter

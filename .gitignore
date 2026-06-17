@@ -1,0 +1,9 @@
+build/
+install/
+log/
+.消毒/
+*.pyc
+.vscode/
+
+# Ignore the specific package you want to leave out
+src/rplidar_ros/
